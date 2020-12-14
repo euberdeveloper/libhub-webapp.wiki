@@ -7,7 +7,7 @@ We adopted the agile-derived framework SCRUM, which focuses on a rapid, flexible
 * Back-end: [Nodejs](https://nodejs.org) + [Typescript](https://www.typescriptlang.org) + [Expressjs](https://expressjs.com)
 * Database: [MongoDB](https://www.mongodb.com)
 * Front-end: [Vue.js](https://Vuejs.org) + [Vuetify](https://vuetifyjs.com)
-* Testing: [Postman](https://www.postman.com/) + [mocha](https://mochajs.org)
+* Testing: [Postman](https://www.postman.com/) + [Mocha](https://mochajs.org) + [Newman](https://github.com/postmanlabs/newman)
 * Deployment: [Heroku](https://www.heroku.com/) + [Travis CI](https://travis-ci.com/)
 
 ## Definition of "Done"
