@@ -20,8 +20,6 @@ The product is considered "Done" when:
 * Changes are committed and handled by the CI: the code is committed and merged into the distributed version control system
 * Documentation updated: the documentation is written and accessible by all the members of the team 
 
-## Sprint backlog
+## Sprint backlog and Burndown chart
 Link to sprint backlog spreadsheet: https://docs.google.com/spreadsheets/d/16MWbpjbBkAYaVcCkFh5WMNNb51BVvcMI0YQ-p60WmgI/edit?ts=5fbe9261#gid=973150055
 
-## Burndown chart
-Link to burndown chart:
