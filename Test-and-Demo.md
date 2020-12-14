@@ -17,6 +17,10 @@ npm run test:mocha
 ## Demoing the project
 
 ### Demoing the webapp
+Make sure you
+* have cloned the repository on your machine
+* have installed Node.js and Node Package Manager
+* are in the project repository
 
 #### Project setup
 ```
