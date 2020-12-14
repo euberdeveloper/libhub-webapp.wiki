@@ -16,6 +16,9 @@ npm run test:mocha
 
 ## Demoing the project
 
+### Live Demo
+A live demo is available [here](link_to_heroku)
+
 ### Demoing the webapp
 Make sure you
 * have cloned the repository on your machine
