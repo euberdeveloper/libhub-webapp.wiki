@@ -1,4 +1,6 @@
-# LibHub
+![LibHub Logo](https://raw.githubusercontent.com/euberdeveloper/libhub-webapp/main/src/assets/logo-rounded.png)<br>
+
+## Project info
 Project name: Libhub<br>
 Group ID: #12<br>
 Repo 1: [Back-End](https://github.com/euberdeveloper/libhub)<br>
