@@ -1,7 +1,14 @@
 # Project Specifications
 
-## Methodology:
+## Methodology
 We adopted the agile-derived framework SCRUM, which focuses on a rapid, flexible and iterative approach. Scrum allowed us to have a higher productivity and introduced a feedback-based evolution strategy. The only downside was the limited number of iterations, which forced us to focus 100% on development in the first sprint while having to both develop the front-end and integrate it with the back-end in during the second sprint.
+
+## Technologies used
+* Back-end: [Nodejs](https://nodejs.org) + [Typescript](https://www.typescriptlang.org) + [Expressjs](https://expressjs.com)
+* Database: [MongoDB](https://www.mongodb.com)
+* Front-end: [Vue.js](https://Vuejs.org) + [Vuetify](https://vuetifyjs.com)
+* Testing: [Postman](https://www.postman.com/) + [mocha](https://mochajs.org)
+* Deployment: [Heroku](https://www.heroku.com/) + [Travis CI](https://travis-ci.com/)
 
 ## Definition of "Done"
 The product is considered "Done" when:
