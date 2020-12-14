@@ -16,8 +16,6 @@ npm run test:mocha
 
 ## Demoing the project
 
-### Demoing the APIs
-
 ### Demoing the webapp
 
 #### Project setup
@@ -39,6 +37,9 @@ npm run build
 ```
 npm run lint
 ```
+
+##### Accessing the Demo
+The webapp Demo will be available on the local network at port 8080
 
 ##### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
