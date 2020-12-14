@@ -1,42 +1,44 @@
-# Testing the project
+# Testing and setting up a Demo of the project
 
-## Postman tests
+## Testing the project
+
+### Postman tests
 The postman tests use Newman and a file called postman_environment to supply the test data.<br>
 To run tests with postman execute
 ```bash
 npm run test:postman
 ```
-## Mocha tests
+### Mocha tests
 To run tests with mocha execute
 ```bash
 npm run test:mocha
 ```
 
-# Demoing the project
+## Demoing the project
 
-## Demoing the APIs
+### Demoing the APIs
 
-## Demoing the webapp
+### Demoing the webapp
 
-### Project setup
+#### Project setup
 ```
 npm install
 ```
 
-#### Compiles and hot-reloads for development
+##### Compiles and hot-reloads for development
 ```
-npm# run serve
+npm run serve
 ```
 
-#### Compiles and minifies for production
+##### Compiles and minifies for production
 ```
 npm run build
 ```
 
-#### Lints and fixes files
+##### Lints and fixes files
 ```
 npm run lint
 ```
 
-#### Customize configuration
+##### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
