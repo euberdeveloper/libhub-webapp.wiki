@@ -1,3 +1,17 @@
+# Testing the project
+
+## Postman tests
+The postman tests use Newman and a file called postman_environment to supply the test data.<br>
+To run tests with postman execute
+```bash
+npm run test:postman
+```
+## Mocha tests
+To run tests with mocha execute
+```bash
+npm run test:mocha
+```
+
 # Demoing the project
 
 ## Demoing the APIs
