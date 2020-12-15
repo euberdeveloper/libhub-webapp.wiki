@@ -1,4 +1,5 @@
 ## APIs
+The APIs are written in Typescript, using the Expressjs framework.
 
 ## Database
 Our project uses a mongodb cluster, the cluster's structure is the following:<br>
