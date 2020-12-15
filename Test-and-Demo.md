@@ -2,6 +2,9 @@
 
 ## Testing the project
 
+### Test Cases
+[Excel with test cases](https://docs.google.com/spreadsheets/d/1JMguSt0gJq4Fxzq-TtnCcja0np2fkF2zLEZArML1SVQ/edit#gid=1999118864)
+
 ### Postman tests
 The postman tests use Newman and a file called postman_environment to supply the test data.<br>
 To run tests with postman execute
