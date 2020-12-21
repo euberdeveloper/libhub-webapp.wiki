@@ -8,6 +8,8 @@
 ### To test run
 ``
 npm run test:mocha
+``
+``
 npm run test:postman
 ``
 
