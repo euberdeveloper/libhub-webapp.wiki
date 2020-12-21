@@ -5,6 +5,12 @@
 ### Test Cases
 [Excel with test cases](https://docs.google.com/spreadsheets/d/1JMguSt0gJq4Fxzq-TtnCcja0np2fkF2zLEZArML1SVQ/edit#gid=1999118864)
 
+### To test run
+``
+npm run test:mocha
+npm run test:postman
+``
+
 ## Demoing the project
 
 ### Live Demo
