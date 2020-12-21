@@ -1,4 +1,4 @@
-![LibHub Logo](https://raw.githubusercontent.com/euberdeveloper/libhub-webapp/main/src/assets/logo-rounded.png)<br>
+![LibHub Logo](https://github.com/euberdeveloper/libhub-webapp/blob/main/vuejs/src/assets/logo-rounded.png)<br>
 
 ## Project info
 Project name: Libhub<br>
