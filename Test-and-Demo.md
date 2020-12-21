@@ -17,7 +17,7 @@ npm run test:postman
 ## Demoing the project
 
 ### Live Demo
-A live demo is available [here](link_to_heroku)
+A live demo is available [here](lib-hub.herokuapp.com)
 
 ### Demoing the webapp
 Make sure you
